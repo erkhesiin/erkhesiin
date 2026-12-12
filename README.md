@@ -6,6 +6,8 @@ former cyber threat intelligence intern @ sony
 
 researching world models, continual learning, multimodal llms
 
+building kal
+
 ---
 
 ![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=3776AB)

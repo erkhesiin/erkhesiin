@@ -4,7 +4,7 @@
 
 former cyber threat intelligence intern @ sony
 
-researching world models and continual learning
+researching world models, continual learning, multimodal llms
 
 ---
 

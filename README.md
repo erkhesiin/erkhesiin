@@ -1,4 +1,4 @@
-# kevin tamir
+# hi, im kevin
 
 ### cs @ virginia tech
 

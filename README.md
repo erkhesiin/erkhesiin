@@ -1,6 +1,6 @@
-# Kevin Tamir
+# kevin tamir
 
-### CS & Math @ Virginia Tech
+### cs @ virginia tech
 
 #### Former Cyber Threat Intelligence Intern @ Sony
 

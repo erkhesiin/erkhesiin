@@ -2,9 +2,9 @@
 
 ### cs @ virginia tech
 
-#### Former Cyber Threat Intelligence Intern @ Sony
+former cyber threat intelligence intern @ sony
 
-#### Now researching world models and continual learning
+researching world models and continual learning
 
 ---
 
@@ -16,7 +16,6 @@
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-000000?style=flat-square&logo=huggingface&logoColor=FFD21E)
 ![MATLAB](https://img.shields.io/badge/MATLAB-000000?style=flat-square)
 ![SQL](https://img.shields.io/badge/SQL-000000?style=flat-square)
-
 ![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=A8B9CC)
 ![C++](https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=00599C)
 ![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=FFFFFF)

@@ -1,14 +1,18 @@
-# kevin tamir
+# Kevin Tamir
 
-[website](https://www.kevintamir.me/) · [writing](https://www.kevintamir.me/blog/) · [linkedin](https://www.linkedin.com/in/kevintamir/)
+### CS & Math @ Virginia Tech
 
-i study computer science at virginia tech. i work on **world models** and **continual learning**, mostly with JEPAs.
+#### Former Cyber Threat Intelligence Intern @ Sony
 
-imagine swapping `A` and `D` halfway through a game of counter-strike. your world model learns that pressing `A` now moves you right. a thousand rounds later, you swap them back.
+#### Now researching world models and continual learning
 
-**does the model remember how to play, or does it have to learn all over again?**
+---
 
-### a couple of experiments
-
-- **[from paper to pytorch](https://github.com/erkhesiin/FP-Harbor-Task)** · i tested whether coding agents could implement forward projection from a paper. in [six runs](https://github.com/erkhesiin/FP-Harbor-Task/blob/main/writeup.md), claude passed every fitting test and failed every prediction test. it forgot to include the input in a list.
-- **[attention sinks](https://github.com/erkhesiin/TDA-of-Attention-Sinks)** · i looked at which loops appear or disappear in a transformer's attention graph when you mask the first token. the pattern i [wrote about](https://www.kevintamir.me/blog/tda-attn-sinks/) didn't hold up across models and prompts.
+![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=3776AB)
+![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![NumPy](https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=4DABCF)
+![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=00599C)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=3178C6)
+![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=FCC624)
+![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=F05032)
